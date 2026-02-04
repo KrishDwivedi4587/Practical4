@@ -43,12 +43,12 @@ const Contact: React.FC = () => {
                 <div className="flex flex-col w-full space-y-5 flex-grow justify-center">
                     <div className="flex flex-col items-center group/item">
                         <span className="text-xs font-bold uppercase tracking-widest text-gray-400 mb-1 group-hover/item:text-brand-terracotta transition-colors">Lifestyle</span>
-                        <span className="text-gray-600 font-sans text-sm md:text-base">+91 9999999</span>
+                        <span className="text-gray-600 font-sans text-sm md:text-base">+91 99999991</span>
                     </div>
                     <div className="w-16 h-px bg-gray-100 mx-auto"></div>
                     <div className="flex flex-col items-center group/item">
                         <span className="text-xs font-bold uppercase tracking-widest text-gray-400 mb-1 group-hover/item:text-brand-terracotta transition-colors">Beauwell</span>
-                        <span className="text-gray-600 font-sans text-sm md:text-base">+91 9999999</span>
+                        <span className="text-gray-600 font-sans text-sm md:text-base">+91 99999991</span>
                     </div>
                 </div>
             </div>
